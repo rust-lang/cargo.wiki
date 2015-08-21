@@ -13,3 +13,4 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
 * [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding cargo dependencies from the command line. (Can also list dependencies as tree)
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
+* [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistcs
