@@ -14,3 +14,4 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding cargo dependencies from the command line. (Can also list dependencies as tree)
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
 * [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistics
+* [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
