@@ -17,3 +17,4 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
 * [cargo-watch](https://github.com/passcod/cargo-watch) - Watch your repo for changes and build automatically.
 * [cargo-clippy](https://github.com/arcnmx/cargo-clippy) - Lint your project using Clippy.
+* [cargo-emscripten](https://github.com/tomaka/cargo-emscripten) - Make your project work in your browser.
