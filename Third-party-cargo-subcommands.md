@@ -19,3 +19,4 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-clippy](https://github.com/arcnmx/cargo-clippy) - Lint your project using Clippy.
 * [cargo-emscripten](https://github.com/tomaka/cargo-emscripten) - Make your project work in your browser.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
+* [cargo-config](https://github.com/wesleywiser/cargo-config) - Print info about the current crate.
