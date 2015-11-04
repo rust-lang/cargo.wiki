@@ -8,15 +8,16 @@ Known third-party subcommands
 
 Below is a list of known community-developed subcommands. Please add your own if it's intended and ready for general use.
 
-* [cargo-dot](https://github.com/maxsnew/cargo-dot) – generate graphs of a Cargo project's dependencies
-* [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
 * [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
-* [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding, removing, and listing cargo dependencies from the command line. (Can also list dependencies as tree)
-* [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
+* [cargo-clippy](https://github.com/arcnmx/cargo-clippy) - Lint your project using Clippy.
+* [cargo-config](https://github.com/wesleywiser/cargo-config) - Print info about the current crate.
 * [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistics
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
-* [cargo-watch](https://github.com/passcod/cargo-watch) - Watch your repo for changes and build automatically.
-* [cargo-clippy](https://github.com/arcnmx/cargo-clippy) - Lint your project using Clippy.
+* [cargo-dot](https://github.com/maxsnew/cargo-dot) – generate graphs of a Cargo project's dependencies
+* [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding, removing, and listing cargo dependencies from the command line. (Can also list dependencies as tree)
 * [cargo-emscripten](https://github.com/tomaka/cargo-emscripten) - Make your project work in your browser.
+* [cargo-graph](https://github.com/kbknapp/cargo-graph) - An updated fork of `cargo-dot` with new features.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
-* [cargo-config](https://github.com/wesleywiser/cargo-config) - Print info about the current crate.
+* [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
+* [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
+* [cargo-watch](https://github.com/passcod/cargo-watch) - Watch your repo for changes and build automatically.
