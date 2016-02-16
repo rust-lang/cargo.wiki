@@ -19,6 +19,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-emscripten](https://github.com/tomaka/cargo-emscripten) - Make your project work in your browser.
 * [cargo-fmt](https://github.com/pwoolcoc/cargo-fmt) - Runs rustfmt on the entire cargo project.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - An updated fork of `cargo-dot` with new features.
+* [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
