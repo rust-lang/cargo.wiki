@@ -14,11 +14,9 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-config](https://github.com/wesleywiser/cargo-config) - Print info about the current crate.
 * [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistics
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
-* [cargo-dot](https://github.com/maxsnew/cargo-dot) – generate graphs of a Cargo project's dependencies
 * [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding, removing, and listing cargo dependencies from the command line. (Can also list dependencies as tree)
-* [cargo-emscripten](https://github.com/tomaka/cargo-emscripten) - Make your project work in your browser.
 * [cargo-fmt](https://github.com/pwoolcoc/cargo-fmt) - Runs rustfmt on the entire cargo project.
-* [cargo-graph](https://github.com/kbknapp/cargo-graph) - An updated fork of `cargo-dot` with new features.
+* [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
