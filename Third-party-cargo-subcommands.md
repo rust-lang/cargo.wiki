@@ -15,7 +15,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistics
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
 * [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding, removing, and listing cargo dependencies from the command line. (Can also list dependencies as tree)
-* [cargo-fmt](https://github.com/pwoolcoc/cargo-fmt) - Runs rustfmt on the entire cargo project.
+* [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
