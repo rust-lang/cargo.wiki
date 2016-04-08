@@ -18,6 +18,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding, removing, and listing cargo dependencies from the command line. (Can also list dependencies as tree)
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
+* [cargo-lipo](https://github.com/TimNN/cargo-lipo) - Automatically create universal libraries for iOS.
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
