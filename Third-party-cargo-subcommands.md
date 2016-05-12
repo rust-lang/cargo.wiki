@@ -9,7 +9,7 @@ Known third-party subcommands
 Below is a list of known community-developed subcommands. Please add your own if it's intended and ready for general use.
 
 * [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
-* [cargo-clippy](https://github.com/arcnmx/cargo-clippy) - Lint your project using Clippy.
+* [clippy](https://github.com/Manishearth/rust-clippy#as-a-cargo-subcommand-cargo-clippy) - Lint your project using Clippy.
 * [cargo-clone](https://github.com/janlikar/cargo-clone) - Fetch source code of a crate
 * [cargo-config](https://github.com/wesleywiser/cargo-config) - Print info about the current crate.
 * [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistics
