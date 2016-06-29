@@ -22,6 +22,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
 * [cargo-lipo](https://github.com/TimNN/cargo-lipo) - Automatically create universal libraries for iOS.
 * [cargo-local-pkgs](https://github.com/jonas-schievink/cargo-local-pkgs) - Run a cargo subcommand on all crates in a repo (eg. `cargo local-pkgs test` to test all crates)
+* [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
