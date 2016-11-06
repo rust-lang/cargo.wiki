@@ -29,6 +29,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
 * [cargo-profiler](https://github.com/pegasos1/cargo-profiler) - A cargo subcommand to profile your applications.
+* [cargo-release](https://github.com/sunng87/cargo-release) - Standardizes the release process of a cargo project.
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
 * [cargo-tree](https://github.com/sfackler/cargo-tree) - List a project's dependencies in a tree-like format. Also supports an "inverted" mode to help determine why a specific crate is being pulled in.
 * [cargo-update](https://github.com/nabijaczleweli/cargo-update) - Check for `cargo install`ed executables' newer versions and update as needed.
