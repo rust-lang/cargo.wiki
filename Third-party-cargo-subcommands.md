@@ -22,6 +22,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-expand](https://github.com/dtolnay/cargo-expand) - Print the result of macro expansion and `#[derive]` expansion.
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
+* [cargo-info](https://gitlab.com/imp/cargo-info) - Get crate information and details from crates.io
 * [cargo-lipo](https://github.com/TimNN/cargo-lipo) - Automatically create universal libraries for iOS.
 * [cargo-local-pkgs](https://github.com/jonas-schievink/cargo-local-pkgs) - Run a cargo subcommand on all crates in a repo (eg. `cargo local-pkgs test` to test all crates)
 * [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
