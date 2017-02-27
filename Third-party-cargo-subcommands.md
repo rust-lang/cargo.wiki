@@ -8,7 +8,7 @@ Known third-party subcommands
 
 Below is a list of known community-developed subcommands. Please add your own if it's intended and ready for general use.
 
-* [cargo-audit](https://github.com/RustSec/cargo-audit) - Audit Cargo.lock for crates with security vulnerabilities reported to the [RustSec Advisory Database](https://github.com/RustSec/advisory-db)
+* [cargo-audit](https://github.com/RustSec/cargo-audit) - Audit Cargo.lock for crates with security vulnerabilities
 * [cargo-benchcmp](https://github.com/BurntSushi/cargo-benchcmp) - Compare output of `cargo bench` output, both runs over time and same benchmarks in multiple modules (e.g. for comparing multiple implementations)
 * [cargo-bitbake](https://github.com/cardoe/cargo-bitbake) - Generate Yocto's bitbake recipes from your Cargo.toml
 * [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
