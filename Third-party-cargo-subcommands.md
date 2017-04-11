@@ -12,6 +12,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-benchcmp](https://github.com/BurntSushi/cargo-benchcmp) - Compare output of `cargo bench` output, both runs over time and same benchmarks in multiple modules (e.g. for comparing multiple implementations)
 * [cargo-bitbake](https://github.com/cardoe/cargo-bitbake) - Generate Yocto's bitbake recipes from your Cargo.toml
 * [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
+* [cargo-cook](https://github.com/vityafx/cargo-cook) - Cooks your crate (packaging & deploying).
 * [clippy](https://github.com/Manishearth/rust-clippy#as-a-cargo-subcommand-cargo-clippy) - Lint your project using Clippy.
 * [cargo-cln](https://gitlab.com/pwoolcoc/cargo-cln) - Alternative to `cargo-clean`, allows running arbitrary commands in addition to wiping out `target/` directory.
 * [cargo-clone](https://github.com/janlikar/cargo-clone) - Fetch source code of a crate
