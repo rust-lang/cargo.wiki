@@ -22,6 +22,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
 * [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding (`cargo-add`), removing (`cargo-rm`), and upgrading (`cargo-upgrade`) cargo dependencies from the command line.
 * [cargo-expand](https://github.com/dtolnay/cargo-expand) - Print the result of macro expansion and `#[derive]` expansion.
+* [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) - Command-line wrapper for using libFuzzer
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
 * [cargo-info](https://gitlab.com/imp/cargo-info) - Get crate information and details from crates.io
