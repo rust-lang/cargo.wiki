@@ -11,6 +11,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-audit](https://github.com/RustSec/cargo-audit) - Audit Cargo.lock for crates with security vulnerabilities
 * [cargo-benchcmp](https://github.com/BurntSushi/cargo-benchcmp) - Compare output of `cargo bench` output, both runs over time and same benchmarks in multiple modules (e.g. for comparing multiple implementations)
 * [cargo-bitbake](https://github.com/cardoe/cargo-bitbake) - Generate Yocto's bitbake recipes from your Cargo.toml
+* [cargo-bloat](https://github.com/RazrFalcon/cargo-bloat) - Find out what takes most of the space in your executable.
 * [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
 * [cargo-cook](https://github.com/vityafx/cargo-cook) - Cooks your crate (packaging & deploying).
 * [clippy](https://github.com/Manishearth/rust-clippy#as-a-cargo-subcommand-cargo-clippy) - Lint your project using Clippy.
