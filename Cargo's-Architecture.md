@@ -1,3 +1,0 @@
-Cargo is a single binary composed of a bunch of subcommands. Each subcommand has its own API interface, similarly to Git's. Subcommands are designed to pipe to one another, and custom subcommands make Cargo easy to extend and attach tools to. 
-
-The purpose of Cargo is to formalize a canonical Rust workflow, by automating the standard tasks associated with distributing software. Cargo simplifies structuring a new project, adding dependencies, writing and running unit tests, and more. 
