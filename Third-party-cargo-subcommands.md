@@ -31,7 +31,6 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-info](https://gitlab.com/imp/cargo-info) - Get crate information and details from crates.io
 * [cargo-license](https://github.com/onur/cargo-license) - List licensing info for the project's dependencies.
 * [cargo-lipo](https://github.com/TimNN/cargo-lipo) - Automatically create universal libraries for iOS.
-* [cargo-local-pkgs](https://github.com/jonas-schievink/cargo-local-pkgs) - Run a cargo subcommand on all crates in a repo (eg. `cargo local-pkgs test` to test all crates)
 * [cargo-make](https://github.com/sagiegurari/cargo-make) - Rust task runner and build tool.
 * [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
