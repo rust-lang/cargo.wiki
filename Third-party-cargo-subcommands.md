@@ -43,6 +43,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-rpm](https://github.com/rustrpm/cargo-rpm) - Build RPM releases of Rust projects using cargo.
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
 * [cargo-tarpaulin](https://github.com/xd009642/tarpaulin) - Code coverage tool for your Rust projects
+* [cargo-tomlfmt](https://github.com/tbrand/cargo-tomlfmt) - Formatting Cargo.toml
 * [cargo-tree](https://github.com/sfackler/cargo-tree) - List a project's dependencies in a tree-like format. Also supports an "inverted" mode to help determine why a specific crate is being pulled in.
 * [cargo-update](https://github.com/nabijaczleweli/cargo-update) - Check for `cargo install`ed executables' newer versions and update as needed.
 * [cargo-urlcrate](https://github.com/Aaron1011/cargo-urlcrate) - Adds URLs of installing/downloading crates to Cargo output
