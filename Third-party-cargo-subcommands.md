@@ -48,3 +48,4 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-urlcrate](https://github.com/Aaron1011/cargo-urlcrate) - Adds URLs of installing/downloading crates to Cargo output
 * [cargo-vendor](https://github.com/alexcrichton/cargo-vendor) - Vendors all crates.io dependencies into a local directory using Cargo's support for source replacement
 * [cargo-watch](https://github.com/passcod/cargo-watch) - Watch your repo for changes and build automatically.
+* [cargo-x](https://github.com/liuchong/cargo-x) - A very simple third-party cargo subcommand to execute a custom command.
