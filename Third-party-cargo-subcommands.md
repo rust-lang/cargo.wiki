@@ -14,7 +14,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-bitbake](https://github.com/cardoe/cargo-bitbake) - Generate Yocto's bitbake recipes from your Cargo.toml
 * [cargo-bloat](https://github.com/RazrFalcon/cargo-bloat) - Find out what takes most of the space in your executable.
 * [cargo-cache](https://github.com/matthiaskrgr/cargo-cache) - Helps you manage the cargo cache (`~/.cargo`), print sizes and clear directories
-* [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
+* [cargo-check](https://github.com/rsolomo/cargo-check) - This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
 * [cargo-cook](https://github.com/vityafx/cargo-cook) - Cooks your crate (packaging & deploying).
 * [clippy](https://github.com/Manishearth/rust-clippy#as-a-cargo-subcommand-cargo-clippy) - Lint your project using Clippy.
 * [cargo-cln](https://gitlab.com/pwoolcoc/cargo-cln) - Alternative to `cargo-clean`, allows running arbitrary commands in addition to wiping out `target/` directory.
@@ -24,10 +24,11 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-deadlinks](https://github.com/deadlinks/cargo-deadlinks) - Check your `cargo doc` documentation for broken links
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
 * [cargo-deb](https://github.com/mmstick/cargo-deb) - Generates & builds Debian packages from cargo projects
-* [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding (`cargo-add`), removing (`cargo-rm`), and upgrading (`cargo-upgrade`) cargo dependencies from the command line.
+* [cargo-edit](https://github.com/killercup/cargo-edit) - A utility for adding (`cargo-add`), removing (`cargo-rm`), and upgrading (`cargo-upgrade`) cargo dependencies from the command line.
 * [cargo-expand](https://github.com/dtolnay/cargo-expand) - Print the result of macro expansion and `#[derive]` expansion.
 * [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) - Command-line wrapper for using libFuzzer
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
+* [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) - Create a new Rust project by leveraging a pre-existing git repository as a template.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs
 * [cargo-info](https://gitlab.com/imp/cargo-info) - Get crate information and details from crates.io
 * [cargo-license](https://github.com/onur/cargo-license) - List licensing info for the project's dependencies.
@@ -36,7 +37,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
-* [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
+* [cargo-outdated](https://github.com/kbknapp/cargo-outdated) - A cargo subcommand for displaying when Rust dependencies are out of date
 * [cargo-pkgbuild](https://github.com/kstep/cargo-pkgbuild) - Generate an Arch PKGBUILD for your crate.
 * [cargo-profiler](https://github.com/pegasos1/cargo-profiler) - A cargo subcommand to profile your applications.
 * [cargo-release](https://github.com/sunng87/cargo-release) - Standardizes the release process of a cargo project.
