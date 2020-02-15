@@ -30,6 +30,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
 * [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) - Command-line wrapper for using libFuzzer
 * [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) - Create a new Rust project by leveraging a pre-existing git repository as a template.
+* [cargo-grammarly](https://github.com/vityafx/cargo-grammarly) - Use the [grammarly](https://grammarly.com/) service for checking English grammar in your crate's documentation.
 * [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs. Unmaintained, consider using [cargo-deps](https://github.com/m-cat/cargo-deps).
 * [cargo-info](https://gitlab.com/imp/cargo-info) - Get crate information and details from crates.io
 * [cargo-license](https://github.com/onur/cargo-license) - List licensing info for the project's dependencies.
