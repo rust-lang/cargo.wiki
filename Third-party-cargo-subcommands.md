@@ -42,6 +42,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) - A cargo subcommand for displaying when Rust dependencies are out of date
+* [cargo-patch](https://github.com/mettke/cargo-patch) - Cargo Subcommand for patching dependencies using patch files.
 * [cargo-pkgbuild](https://github.com/kstep/cargo-pkgbuild) - Generate an Arch PKGBUILD for your crate.
 * [cargo-profiler](https://github.com/svenstaro/cargo-profiler) - A cargo subcommand to profile your applications.
 * [cargo-release](https://github.com/sunng87/cargo-release) - Standardizes the release process of a cargo project.
