@@ -23,6 +23,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-count](https://github.com/kbknapp/cargo-count) - counts lines of code in cargo projects, including giving naive unsafe statistics
 * [cargo-deadlinks](https://github.com/deadlinks/cargo-deadlinks) - Check your `cargo doc` documentation for broken links
 * [cargo-deb](https://github.com/mmstick/cargo-deb) - Generates & builds Debian packages from cargo projects.
+* [cargo-deny](https://github.com/EmbarkStudios/cargo-deny) - Lint your dependencies
 * [cargo-deps](https://github.com/m-cat/cargo-deps) - Create dependency diagrams for your Rust projects.
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
 * [dors](https://github.com/aklitzke/dors) - Task runner for cargo. Deploy, load, or run other scripts from your cargo project
