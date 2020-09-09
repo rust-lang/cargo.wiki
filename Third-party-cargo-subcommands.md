@@ -25,6 +25,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-deb](https://github.com/mmstick/cargo-deb) - Generates & builds Debian packages from cargo projects.
 * [cargo-deny](https://github.com/EmbarkStudios/cargo-deny) - Lint your dependencies
 * [cargo-deps](https://github.com/m-cat/cargo-deps) - Create dependency diagrams for your Rust projects.
+* [cargo-diet](https://github.com/the-lean-crate/cargo-diet) - Make your crate lean by computing size-optimal include directives for Cargo manifests.
 * [cargo-do](https://github.com/pwoolcoc/cargo-do) - Run multiple cargo subcommands in sequence (e.g., `cargo do clean, build`)
 * [dors](https://github.com/aklitzke/dors) - Task runner for cargo. Deploy, load, or run other scripts from your cargo project
 * [cargo-edit](https://github.com/killercup/cargo-edit) - A utility for adding (`cargo-add`), removing (`cargo-rm`), and upgrading (`cargo-upgrade`) cargo dependencies from the command line.
