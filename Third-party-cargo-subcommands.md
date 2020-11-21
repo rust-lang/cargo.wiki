@@ -63,5 +63,5 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-vendor](https://github.com/alexcrichton/cargo-vendor) - Vendors all crates.io dependencies into a local directory using Cargo's support for source replacement
 * [cargo-watch](https://github.com/passcod/cargo-watch) - Watch your repo for changes and build automatically.
 * [cargo-with](https://github.com/cbourjau/cargo-with) - A cargo-subcommand making it easy to run the build artifacts produced by `cargo run` or `cargo build` through other tools such as `gdb`, `strace`, `valgrind`, `rr`, etc.
-* [cargo-wix](https://github.com/volks73/cargo-wix) - Builds a Windows installer (msi) using the Wix Toolset based on the content's of a package's manifest (Cargo.toml)
+* [cargo-wix](https://github.com/volks73/cargo-wix) - Builds a Windows installer (msi) using the Wix Toolset based on the contents of a package's manifest (Cargo.toml)
 * [cargo-x](https://github.com/liuchong/cargo-x) - A very simple third-party cargo subcommand to execute a custom command.
