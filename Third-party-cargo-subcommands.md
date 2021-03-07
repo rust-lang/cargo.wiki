@@ -31,6 +31,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-edit](https://github.com/killercup/cargo-edit) - A utility for adding (`cargo-add`), removing (`cargo-rm`), and upgrading (`cargo-upgrade`) cargo dependencies from the command line.
 * [cargo-expand](https://github.com/dtolnay/cargo-expand) - Print the result of macro expansion and `#[derive]` expansion.
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
+* [cargo-free](https://github.com/SirWindfield/cargo-free) - Check whether a crate name is available on crates.io.
 * [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) - Command-line wrapper for using libFuzzer
 * [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) - Create a new Rust project by leveraging a pre-existing git repository as a template.
 * [cargo-grammarly](https://github.com/vityafx/cargo-grammarly) - Use the [grammarly](https://grammarly.com/) service for checking English grammar in your crate's documentation.
