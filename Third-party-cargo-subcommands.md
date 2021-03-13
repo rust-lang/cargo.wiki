@@ -44,6 +44,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-make](https://github.com/sagiegurari/cargo-make) - Rust task runner and build tool.
 * [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
+* [cargo-next](https://github.com/conventional-commits-rs/cargo-next) - Query or set the next version of a crate.
 * [cargo-open](https://github.com/carols10cents/cargo-open) - Quickly open your crate in your editor.
 * [cargo-outdated](https://github.com/kbknapp/cargo-outdated) - A cargo subcommand for displaying when Rust dependencies are out of date
 * [cargo-patch](https://github.com/mettke/cargo-patch) - Cargo Subcommand for patching dependencies using patch files.
