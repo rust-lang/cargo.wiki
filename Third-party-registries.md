@@ -1,0 +1,18 @@
+The following is a list of commercial and community-developed [registries](https://doc.rust-lang.org/cargo/reference/registries.html) and tools for supporting registries. Please add your own if it's intended and ready for general use.
+
+### Commercial Registries
+
+* [Cloudsmith](https://cloudsmith.com/blog/announcing-native-cargo-uploads-in-cloudsmith/)
+* [JFrog Artifactory](https://www.jfrog.com/confluence/display/JFROG/Cargo+Registry)
+
+### Open-source Registries
+
+* [Alexandrie](https://hirevo.github.io/alexandrie/installation-script.html)
+* [Estuary](https://github.com/onelson/estuary)
+* [Ktra](https://book.ktra.dev/)
+* [Meuse](https://www.meuse.mcorbin.fr/)
+
+### Other tools and libraries
+
+* [cargo index](https://github.com/ehuss/cargo-index) - A demonstration CLI and API, not intended for production use.
+* [registry_api](https://github.com/Protryon/registry_api) - Server-side Cargo registry API library.
