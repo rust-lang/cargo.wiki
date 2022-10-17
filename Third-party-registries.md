@@ -18,4 +18,5 @@ The following is a list of commercial and community-developed [registries](https
 ### Other tools and libraries
 
 * [cargo index](https://github.com/ehuss/cargo-index) - A demonstration CLI and API, not intended for production use.
+* [cargo-http-registry](https://github.com/d-e-s-o/cargo-http-registry) - A cargo registry allowing for quick publishing (and downloading) of crates locally.
 * [registry_api](https://github.com/Protryon/registry_api) - Server-side Cargo registry API library.
