@@ -63,11 +63,9 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-supply-chain](https://github.com/rust-secure-code/cargo-supply-chain/) - Gather author, contributor and publisher data on crates in your dependency graph.
 * [cargo-tarpaulin](https://github.com/xd009642/tarpaulin) - Code coverage tool for your Rust projects
 * [cargo-tomlfmt](https://github.com/tbrand/cargo-tomlfmt) - Formatting Cargo.toml
-* [cargo-tree](https://github.com/sfackler/cargo-tree) - List a project's dependencies in a tree-like format. Also supports an "inverted" mode to help determine why a specific crate is being pulled in.
 * [cargo-update](https://github.com/nabijaczleweli/cargo-update) - Check for `cargo install`ed executables' newer versions and update as needed.
 * [cargo-urlcrate](https://github.com/Aaron1011/cargo-urlcrate) - Adds URLs of installing/downloading crates to Cargo output
 * [cargo-valgrind](https://github.com/jfrimmel/cargo-valgrind) - Runs a binary, example, bench, ... inside `valgrind` to check for memory leaks. Helpful in FFI contexts.
-* [cargo-vendor](https://github.com/alexcrichton/cargo-vendor) - Vendors all crates.io dependencies into a local directory using Cargo's support for source replacement
 * [cargo-watch](https://github.com/passcod/cargo-watch) - Watch your repo for changes and build automatically.
 * [cargo-whereis](https://github.com/coriolinus/whereis) - Locate a particular crate within a workspace.
 * [cargo-with](https://github.com/cbourjau/cargo-with) - A cargo-subcommand making it easy to run the build artifacts produced by `cargo run` or `cargo build` through other tools such as `gdb`, `strace`, `valgrind`, `rr`, etc.
