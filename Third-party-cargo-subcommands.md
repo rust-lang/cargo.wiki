@@ -63,6 +63,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-supply-chain](https://github.com/rust-secure-code/cargo-supply-chain/) - Gather author, contributor and publisher data on crates in your dependency graph.
 * [cargo-tarpaulin](https://github.com/xd009642/tarpaulin) - Code coverage tool for your Rust projects
 * [cargo-tomlfmt](https://github.com/tbrand/cargo-tomlfmt) - Formatting Cargo.toml
+* [cargo-trend](https://github.com/dalance/cargo-trend) - Generate trend graph of dependent crates
 * [cargo-update](https://github.com/nabijaczleweli/cargo-update) - Check for `cargo install`ed executables' newer versions and update as needed.
 * [cargo-urlcrate](https://github.com/Aaron1011/cargo-urlcrate) - Adds URLs of installing/downloading crates to Cargo output
 * [cargo-valgrind](https://github.com/jfrimmel/cargo-valgrind) - Runs a binary, example, bench, ... inside `valgrind` to check for memory leaks. Helpful in FFI contexts.
