@@ -34,6 +34,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-expand](https://github.com/dtolnay/cargo-expand) - Print the result of macro expansion and `#[derive]` expansion.
 * [rustfmt](https://github.com/rust-lang-nursery/rustfmt) - Format Rust code according to style guidelines.
 * [cargo-free](https://github.com/SirWindfield/cargo-free) - Check whether a crate name is available on crates.io.
+* [cargo-function-history](https://github.com/mendelsshop/git_function_history/tree/main/cargo-function-history) - search the files in your git history for fumctions with a certain name.
 * [cargo-funnel](https://github.com/TomPridham/cargo-funnel) - Sorts and formats your Cargo.toml
 * [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) - Command-line wrapper for using libFuzzer
 * [cargo-generate](https://github.com/cargo-generate/cargo-generate) - Create a new Rust project by leveraging a pre-existing git repository as a template.
