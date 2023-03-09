@@ -4,6 +4,7 @@ The following is a list of commercial and community-developed [registries](https
 
 * [Cloudsmith](https://cloudsmith.com/blog/announcing-native-cargo-uploads-in-cloudsmith/)
 * [JFrog Artifactory](https://www.jfrog.com/confluence/display/JFROG/Cargo+Registry)
+* [JetBrains Space](https://www.jetbrains.com/help/space/cargo-sparse-registry.html)
 * [Kellnr](https://www.bitfalter.com/kellnr) Free community edition & commercial support
 * [Sonatype Nexus OSS](https://www.sonatype.com/products/repository-oss) (Free) with the community [Cargo extension](https://github.com/sonatype-nexus-community/nexus-repository-cargo)
 * [Shipyard.rs](https://shipyard.rs)
