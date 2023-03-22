@@ -15,6 +15,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Estuary](https://github.com/onelson/estuary)
 * [Ktra](https://book.ktra.dev/)
 * [Meuse](https://www.meuse.mcorbin.fr/)
+* [Gitea](https://gitea.io/) - A git hosting system which includes a Cargo registry.
 
 ### Other tools and libraries
 
