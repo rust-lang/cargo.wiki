@@ -61,6 +61,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-rpm](https://github.com/rustrpm/cargo-rpm) - Build RPM releases of Rust projects using cargo.
 * [cargo-sandbox](https://github.com/rust-secure-code/cargo-sandbox) - Perform Cargo builds inside of a sandboxed environment (WIP).
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
+* [cargo-semver-checks](https://github.com/obi1kenobi/cargo-semver-checks) - Scan your Rust crate for semver violations.
 * [cargo-sort-ck](https://github.com/DevinR528/cargo-sort-ck) - Checks that your Cargo.toml dependencies are sorted alphabetically.
 * [cargo-supply-chain](https://github.com/rust-secure-code/cargo-supply-chain/) - Gather author, contributor and publisher data on crates in your dependency graph.
 * [cargo-tarpaulin](https://github.com/xd009642/tarpaulin) - Code coverage tool for your Rust projects
