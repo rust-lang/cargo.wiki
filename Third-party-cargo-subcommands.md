@@ -74,4 +74,5 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-whereis](https://github.com/coriolinus/whereis) - Locate a particular crate within a workspace.
 * [cargo-with](https://github.com/cbourjau/cargo-with) - A cargo-subcommand making it easy to run the build artifacts produced by `cargo run` or `cargo build` through other tools such as `gdb`, `strace`, `valgrind`, `rr`, etc.
 * [cargo-wix](https://github.com/volks73/cargo-wix) - Builds a Windows installer (msi) using the Wix Toolset based on the contents of a package's manifest (Cargo.toml)
+* [cargo-workspaces](https://github.com/pksunkara/cargo-workspaces) - Workspace management (create, version, publish) tool.
 * [cargo-x](https://github.com/liuchong/cargo-x) - A very simple third-party cargo subcommand to execute a custom command.
