@@ -16,6 +16,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Ktra](https://book.ktra.dev/)
 * [Meuse](https://www.meuse.mcorbin.fr/)
 * [Gitea](https://gitea.io/) - A git hosting system which includes a Cargo registry.
+* [w4/gitlab-cargo-shim](https://github.com/w4/gitlab-cargo-shim) host a Cargo registry using the GitLab package repository
 
 ### Other tools and libraries
 
