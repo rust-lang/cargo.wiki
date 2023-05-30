@@ -2,6 +2,7 @@ The following is a list of commercial and community-developed [registries](https
 
 ### Commercial Registries
 
+* [Benthic Zone](https://benthiczone.dev/)
 * [Cloudsmith](https://cloudsmith.com/blog/announcing-native-cargo-uploads-in-cloudsmith/)
 * [JFrog Artifactory](https://www.jfrog.com/confluence/display/JFROG/Cargo+Registry)
 * [JetBrains Space](https://www.jetbrains.com/help/space/cargo-sparse-registry.html)
