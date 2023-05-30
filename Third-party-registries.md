@@ -9,6 +9,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Kellnr](https://www.bitfalter.com/kellnr) Free community edition & commercial support
 * [Sonatype Nexus OSS](https://www.sonatype.com/products/repository-oss) (Free) with the community [Cargo extension](https://github.com/sonatype-nexus-community/nexus-repository-cargo)
 * [Shipyard.rs](https://shipyard.rs)
+* [Code Code Ship](https://codecodeship.com) Sell pro / paid versions of your library.
 
 ### Open-source Registries
 
