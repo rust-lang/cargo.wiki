@@ -13,7 +13,7 @@ The following is a list of commercial and community-developed [registries](https
 
 ### Open-source Registries
 
-* [Crates Registry](https://github.com/TalRoni/crates-registry)
+* [Crates Registry](https://github.com/TalRoni/crates-registry) - A tool for serving and publishing crates and serving rustup installation.
 * [Alexandrie](https://hirevo.github.io/alexandrie/installation-script.html)
 * [Estuary](https://github.com/onelson/estuary)
 * [Ktra](https://book.ktra.dev/)
