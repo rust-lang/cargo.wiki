@@ -2,6 +2,7 @@ The following is a list of commercial and community-developed [registries](https
 
 ### Commercial Registries
 
+* [Azure Artifacts](https://learn.microsoft.com/azure/devops/artifacts/get-started-cargo)
 * [Benthic Zone](https://benthiczone.dev/)
 * [Cloudsmith](https://cloudsmith.com/blog/announcing-native-cargo-uploads-in-cloudsmith/)
 * [JFrog Artifactory](https://www.jfrog.com/confluence/display/JFROG/Cargo+Registry)
