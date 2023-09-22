@@ -7,7 +7,6 @@ The following is a list of commercial and community-developed [registries](https
 * [Cloudsmith](https://cloudsmith.com/blog/announcing-native-cargo-uploads-in-cloudsmith/)
 * [JFrog Artifactory](https://www.jfrog.com/confluence/display/JFROG/Cargo+Registry)
 * [JetBrains Space](https://www.jetbrains.com/help/space/cargo-sparse-registry.html)
-* [Kellnr](https://www.bitfalter.com/kellnr) Free community edition & commercial support
 * [Sonatype Nexus OSS](https://www.sonatype.com/products/repository-oss) (Free) with the community [Cargo extension](https://github.com/sonatype-nexus-community/nexus-repository-cargo)
 * [Shipyard.rs](https://shipyard.rs)
 * [Code Code Ship](https://codecodeship.com) Sell pro / paid versions of your library.
@@ -18,6 +17,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Alexandrie](https://hirevo.github.io/alexandrie/installation-script.html)
 * [Panamax](https://github.com/panamax-rs/panamax) - Mirror rustup and crates.io repositories, for offline Rust and cargo usage.
 * [Estuary](https://github.com/onelson/estuary)
+* [Kellnr](https://kellnr.io/)
 * [Ktra](https://book.ktra.dev/)
 * [Meuse](https://www.meuse.mcorbin.fr/)
 * [Gitea](https://gitea.io/) - A git hosting system which includes a Cargo registry.
