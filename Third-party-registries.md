@@ -17,7 +17,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Alexandrie](https://hirevo.github.io/alexandrie/installation-script.html)
 * [Panamax](https://github.com/panamax-rs/panamax) - Mirror rustup and crates.io repositories, for offline Rust and cargo usage.
 * [Estuary](https://github.com/onelson/estuary)
-* [Kellnr](https://kellnr.io/)
+* [Kellnr](https://kellnr.io/) - Private registry, host documentation, proxy crates.io
 * [Ktra](https://book.ktra.dev/)
 * [Meuse](https://www.meuse.mcorbin.fr/)
 * [Gitea](https://gitea.io/) - A git hosting system which includes a Cargo registry.
