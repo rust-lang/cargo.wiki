@@ -5,4 +5,4 @@ Ed Page ([join](https://meet.jit.si/CargoOfficeHours)) and other team members as
 - Thursday: [9:00 PM UTC](https://dateful.com/convert/utc?t=9pm)
 
 Jacob Finkelman ([join](https://meet.jit.si/CargoOfficeHours)) with a focus on dependency resolution.
-- Wednesday: [8:00 PM UTC](https://dateful.com/convert/utc?t=8pm)
+- Wednesday: [9:00 PM UTC](https://dateful.com/convert/utc?t=9pm)
