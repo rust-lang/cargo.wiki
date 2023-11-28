@@ -6,4 +6,4 @@ Ed Page ([join](https://meet.jit.si/CargoOfficeHours)) and other team members as
   - Canceled for November 23
 
 Jacob Finkelman ([join](https://meet.jit.si/CargoOfficeHours)) with a focus on dependency resolution.
-- Wednesday: [9:00 PM UTC](https://dateful.com/convert/utc?t=9pm)
+- Wednesday: [6:00 PM UTC](https://dateful.com/convert/utc?t=6pm)
