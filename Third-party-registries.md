@@ -4,7 +4,7 @@ The following is a list of commercial and community-developed [registries](https
 
 * [Azure Artifacts](https://learn.microsoft.com/azure/devops/artifacts/get-started-cargo)
 * [Benthic Zone](https://benthiczone.dev/)
-* [Cloudsmith](https://cloudsmith.com/blog/announcing-native-cargo-uploads-in-cloudsmith/)
+* [Cloudsmith](https://cloudsmith.com/product/formats/cargo-registry)
 * [JFrog Artifactory](https://www.jfrog.com/confluence/display/JFROG/Cargo+Registry)
 * [JetBrains Space](https://www.jetbrains.com/help/space/cargo-sparse-registry.html)
 * [Sonatype Nexus OSS](https://www.sonatype.com/products/repository-oss) (Free) with the community [Cargo extension](https://github.com/sonatype-nexus-community/nexus-repository-cargo)
