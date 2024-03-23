@@ -59,7 +59,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-pkgbuild](https://github.com/kstep/cargo-pkgbuild) - Generate an Arch PKGBUILD for your crate.
 * [cargo-profiler](https://github.com/svenstaro/cargo-profiler) - A cargo subcommand to profile your applications.
 * [cargo-release](https://github.com/sunng87/cargo-release) - Standardizes the release process of a cargo project.
-* [cargo-repro](https://github.com/rust-secure-code/cargo-repro) - Build and verify byte-for-byte reproducible Rust packages using a Cargo-based workflow (WIP).
+* [cargo-repro](https://github.com/rust-secure-code/cargo-repro) - Build and verify byte-for-byte reproducible Rust packages using a Cargo-based workflow (project discontinued).
 * [cargo-rpm](https://github.com/rustrpm/cargo-rpm) - Build RPM releases of Rust projects using cargo.
 * [cargo-sandbox](https://github.com/rust-secure-code/cargo-sandbox) - Perform Cargo builds inside of a sandboxed environment (WIP).
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
