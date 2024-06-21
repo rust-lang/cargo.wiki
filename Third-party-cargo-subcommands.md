@@ -42,6 +42,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-linked](https://github.com/JojiiOfficial/cargo-linked) - List Linked packages for a rust binary.
 * [cargo-lipo](https://github.com/TimNN/cargo-lipo) - Automatically create universal libraries for iOS.
 * [cargo-lock](https://github.com/RustSec/rustsec/tree/main/cargo-lock) - List packages, show dependency trees, and translate formats for `Cargo.lock` files.
+* [cargo-machete](https://github.com/bnjbvr/cargo-machete) - Detects unused dependencies in Rust projects, in a fast (yet imprecise) way.
 * [cargo-make](https://github.com/sagiegurari/cargo-make) - Rust task runner and build tool.
 * [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
