@@ -2,6 +2,7 @@ The following is a list of commercial and community-developed [registries](https
 
 ### Commercial Registries
 
+* [AWS CodeArtifact](https://docs.aws.amazon.com/codeartifact/latest/ug/using-cargo.html)
 * [Azure Artifacts](https://learn.microsoft.com/azure/devops/artifacts/get-started-cargo)
 * [Benthic Zone](https://benthiczone.dev/)
 * [Cloudsmith](https://cloudsmith.com/product/formats/cargo-registry)
