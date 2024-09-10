@@ -16,6 +16,7 @@ The following is a list of commercial and community-developed [registries](https
 
 * [Crates Registry](https://github.com/TalRoni/crates-registry) - A tool for serving and publishing crates and serving rustup installation.
 * [Alexandrie](https://hirevo.github.io/alexandrie/installation-script.html)
+* [Cratery](https://github.com/cenotelie/cratery) - Lightweight private cargo registry with batteries included, built for organisations
 * [Panamax](https://github.com/panamax-rs/panamax) - Mirror rustup and crates.io repositories, for offline Rust and cargo usage.
 * [Estuary](https://github.com/onelson/estuary)
 * [Kellnr](https://kellnr.io/) - Private registry, host documentation, proxy crates.io
