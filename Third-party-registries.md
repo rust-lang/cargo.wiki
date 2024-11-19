@@ -11,6 +11,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Sonatype Nexus OSS](https://www.sonatype.com/products/repository-oss) (Free) with the community [Cargo extension](https://github.com/sonatype-nexus-community/nexus-repository-cargo)
 * [Shipyard.rs](https://shipyard.rs)
 * [Code Code Ship](https://codecodeship.com) Sell pro / paid versions of your library.
+* [Inedo ProGet](https://docs.inedo.com/docs/proget/feeds/cargo) available in the free edition
 
 ### Open-source Registries
 
