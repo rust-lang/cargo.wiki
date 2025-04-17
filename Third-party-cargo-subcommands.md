@@ -21,7 +21,6 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-deadlinks](https://github.com/deadlinks/cargo-deadlinks) - Check your `cargo doc` documentation for broken links
 * [cargo-deb](https://github.com/mmstick/cargo-deb) - Generates & builds Debian packages from cargo projects.
 * [cargo-deny](https://github.com/EmbarkStudios/cargo-deny) - Lint your dependencies
-* [cargo-deps](https://github.com/m-cat/cargo-deps) - Create dependency diagrams for your Rust projects.
 * [cargo-diet](https://github.com/the-lean-crate/cargo-diet) - Make your crate lean by computing size-optimal include directives for Cargo manifests.
 * [cargo-dist](https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands) - `cargo build` but For Building Final Distributable Artifacts and uploading them to an archive.
 * [cargo-dinghy](https://github.com/sonos/dinghy) - Easier cross-compilation for phones and single boards computers.
@@ -35,7 +34,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) - Command-line wrapper for using libFuzzer
 * [cargo-generate](https://github.com/cargo-generate/cargo-generate) - Create a new Rust project by leveraging a pre-existing git repository as a template.
 * [cargo-grammarly](https://github.com/vityafx/cargo-grammarly) - Use the [grammarly](https://grammarly.com/) service for checking English grammar in your crate's documentation.
-* [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs. Unmaintained, consider using [cargo-deps](https://github.com/m-cat/cargo-deps).
+* [cargo-graph](https://github.com/kbknapp/cargo-graph) - Build GraphViz DOT files of dependency graphs.
 * [cargo-info](https://gitlab.com/imp/cargo-info) - Get crate information and details from crates.io
 * [cargo-lambda](https://github.com/cargo-lambda/cargo-lambda) - Build and deploy AWS Lambda functions built with Rust
 * [cargo-license](https://github.com/onur/cargo-license) - List licensing info for the project's dependencies.
