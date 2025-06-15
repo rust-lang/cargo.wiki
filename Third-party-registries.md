@@ -23,7 +23,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Kellnr](https://kellnr.io/) - Private registry, host documentation, proxy crates.io
 * [Ktra](https://book.ktra.dev/)
 * [Margo](https://github.com/integer32llc/margo) - a simple Cargo registry using static files
-* [Meuse](https://www.meuse.mcorbin.fr/)
+* [Meuse](https://github.com/mcorbin/meuse)
 * [Gitea](https://gitea.io/) - A git hosting system which includes a Cargo registry.
 * [w4/gitlab-cargo-shim](https://github.com/w4/gitlab-cargo-shim) host a Cargo registry using the GitLab package repository
 
