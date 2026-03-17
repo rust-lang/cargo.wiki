@@ -16,6 +16,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-bloat](https://github.com/RazrFalcon/cargo-bloat) - Find out what takes most of the space in your executable.
 * [cargo-bundle](https://github.com/burtonageo/cargo-bundle) - Wrap Rust executables in OS-specific app bundles (linux, apple, windows, etc.)
 * [cargo-cache](https://github.com/matthiaskrgr/cargo-cache) - Helps you manage the cargo cache (`~/.cargo`), print sizes and clear directories
+* [cargo-chef](https://github.com/lukemathwalker/cargo-chef) — A cargo-subcommand to speed up Rust Docker builds using Docker layer caching
 * [cargo-cook](https://github.com/vityafx/cargo-cook) - Cooks your crate (packaging & deploying).
 * [cargo-clone](https://github.com/janlikar/cargo-clone) - Fetch source code of a crate
 * [cargo-deadlinks](https://github.com/deadlinks/cargo-deadlinks) - Check your `cargo doc` documentation for broken links
