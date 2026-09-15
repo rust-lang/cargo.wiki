@@ -59,6 +59,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-script](https://github.com/DanielKeep/cargo-script) - designed to let people quickly and easily run Rust "scripts" which can make use of Cargo's package ecosystem.
 * [cargo-semver-checks](https://github.com/obi1kenobi/cargo-semver-checks) - Scan your Rust crate for semver violations.
 * [cargo-sort-ck](https://github.com/DevinR528/cargo-sort-ck) - Checks that your Cargo.toml dependencies are sorted alphabetically.
+* [cargo-storage](https://github.com/ranger-ross/cargo-storage) - Cargo storage management CLI/TUI
 * [cargo-supply-chain](https://github.com/rust-secure-code/cargo-supply-chain/) - Gather author, contributor and publisher data on crates in your dependency graph.
 * [cargo-tarpaulin](https://github.com/xd009642/tarpaulin) - Code coverage tool for your Rust projects
 * [cargo-tomlfmt](https://github.com/tbrand/cargo-tomlfmt) - Formatting Cargo.toml
