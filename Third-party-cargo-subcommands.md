@@ -44,6 +44,7 @@ Below is a list of known community-developed subcommands. Please add your own if
 * [cargo-lock](https://github.com/RustSec/rustsec/tree/main/cargo-lock) - List packages, show dependency trees, and translate formats for `Cargo.lock` files.
 * [cargo-machete](https://github.com/bnjbvr/cargo-machete) - Detects unused dependencies in Rust projects, in a fast (yet imprecise) way.
 * [cargo-make](https://github.com/sagiegurari/cargo-make) - Rust task runner and build tool.
+* [cargo-modernize](https://github.com/Dankosik/cargo-modernize) - Fast read-only syntax-tree scanner and Rust 1.64–1.100 / Edition 2024 modernization catalog
 * [cargo-modules](https://github.com/regexident/cargo-modules) - List a project's modules in a tree-like format. 
 * [cargo-multi](https://github.com/imp/cargo-multi) - Run a cargo command on multiple crates.
 * [cargo-mutants](https://github.com/sourcefrog/cargo-mutants) - Check whether your tests catch injected synthetic bugs
