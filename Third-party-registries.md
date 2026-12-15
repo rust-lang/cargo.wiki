@@ -26,6 +26,7 @@ The following is a list of commercial and community-developed [registries](https
 * [Meuse](https://github.com/mcorbin/meuse)
 * [Gitea](https://gitea.io/) - A git hosting system which includes a Cargo registry.
 * [w4/gitlab-cargo-shim](https://github.com/w4/gitlab-cargo-shim) host a Cargo registry using the GitLab package repository
+* [pulp_rust](https://pulpproject.org/pulp_rust/) - Cargo registry support for the Pulp repository management suite. Supports private registries with access control and crates.io caching proxy.
 
 ### Other tools and libraries
 
